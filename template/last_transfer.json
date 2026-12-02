@@ -1,13 +1,13 @@
 {
-  "lastRunDate": "2026-12-01T17:56:57.074Z",
-  "previousFileName": "All_24.pdf",
-  "generatedFileName": "All_25.pdf",
-  "fileSize": 454467,
-  "sha256Hash": "d52e1f64db09f0200c8255f1684db59f3bb30595f97463fb949a5b2a68c3760b",
+  "lastRunDate": "2026-12-02T14:40:15.916Z",
+  "previousFileName": "All_25.pdf",
+  "generatedFileName": "All_26.pdf",
+  "fileSize": 454473,
+  "sha256Hash": "462486957032bddc8bec49595dd98c64a7b103c65de1a7f4beac4499bb4a5793",
   "replacements": 48,
   "pages": 12,
-  "websiteAFileId": "ea4fca1b-6d53-4ffc-91e2-737c7c8b508f",
-  "websiteBFileId": "6b0f0a679f0609b9f69bf041",
-  "durationSeconds": "77.9",
+  "websiteAFileId": "23521aef-f77c-4c66-b1f5-ec6795c5a9e9",
+  "websiteBFileId": "6b102dce79f1e3716d90d009",
+  "durationSeconds": "61.4",
   "status": "success"
 }
